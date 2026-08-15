@@ -1,0 +1,294 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="es" class="h-full bg-slate-950 text-slate-100"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Illustrious Studio - SeaArt Style&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Custom Scrollbar */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>::-webkit-scrollbar { width: 6px; height: 6px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>::-webkit-scrollbar-track { background: #090d16; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>::-webkit-scrollbar-thumb { background: #2e384d; border-radius: 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>::-webkit-scrollbar-thumb:hover { background: #8b5cf6; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="h-full flex flex-col font-sans overflow-hidden"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- TOP NAVBAR --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header class="h-14 border-b border-slate-800 bg-slate-900/80 backdrop-blur px-4 flex items-center justify-between shrink-0 z-20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-purple-600 to-indigo-500 flex items-center justify-center font-bold text-white shadow-lg shadow-purple-500/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>✨</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="text-sm font-bold tracking-wide text-white"&gt;Illustrious Studio&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-[10px] text-purple-400 font-mono"&gt;WAI-SDXL Engine v1.0&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Indicador de API --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="flex items-center space-x-2 bg-slate-950 px-3 py-1 rounded-full border border-slate-800 text-xs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="text-slate-400"&gt;Estado: &lt;strong class="text-slate-200"&gt;Listo&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- MAIN STUDIO LAYOUT --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="flex-1 flex overflow-hidden"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- LEFT SIDEBAR: CONTROL PANEL (SEAART STYLE) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;aside class="w-80 border-r border-slate-800 bg-slate-900/50 p-4 overflow-y-auto space-y-6 shrink-0 hidden md:block"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Selector de Modelo --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"&gt;Modelo Activo&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-slate-950 border border-purple-500/30 rounded-xl p-3 flex items-center space-x-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="w-10 h-10 rounded-lg bg-purple-900/50 flex items-center justify-center text-purple-300 font-bold text-xs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>SDXL</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-xs font-semibold text-white"&gt;WAI-ILLUSTRIOUS-SDXL&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-[10px] text-slate-400"&gt;Anime Semi-Realista Pro&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Ratio / Dimensiones --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"&gt;Proporción de Imagen&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-3 gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button onclick="setRatio('2:3', 832, 1216, this)" class="ratio-btn active border-purple-500 bg-purple-500/20 text-purple-300 border rounded-xl p-2.5 flex flex-col items-center justify-center space-y-1 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-4 h-6 border-2 border-current rounded-sm"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] font-medium"&gt;2:3 (832x1216)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button onclick="setRatio('1:1', 1024, 1024, this)" class="ratio-btn border-slate-800 bg-slate-950 text-slate-400 border rounded-xl p-2.5 flex flex-col items-center justify-center space-y-1 hover:border-slate-700 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-5 h-5 border-2 border-current rounded-sm"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] font-medium"&gt;1:1 (1024x1024)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button onclick="setRatio('16:9', 1216, 832, this)" class="ratio-btn border-slate-800 bg-slate-950 text-slate-400 border rounded-xl p-2.5 flex flex-col items-center justify-center space-y-1 hover:border-slate-700 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="w-6 h-4 border-2 border-current rounded-sm"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] font-medium"&gt;16:9 (1216x832)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Sampling Steps --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex justify-between items-center mb-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label class="text-xs font-semibold text-slate-400 uppercase tracking-wider"&gt;Pasos (Steps)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span id="stepsVal" class="text-xs font-mono text-purple-400"&gt;28&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="range" id="steps" min="15" max="50" value="28" oninput="document.getElementById('stepsVal').innerText = this.value" class="w-full accent-purple-500 bg-slate-950"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- CFG Scale --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex justify-between items-center mb-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label class="text-xs font-semibold text-slate-400 uppercase tracking-wider"&gt;CFG Scale (Escala)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span id="cfgVal" class="text-xs font-mono text-purple-400"&gt;6.0&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="range" id="cfg" min="1" max="15" step="0.5" value="6.0" oninput="document.getElementById('cfgVal').innerText = this.value" class="w-full accent-purple-500 bg-slate-950"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Sampler --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"&gt;Muestreador (Sampler)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;select id="sampler" class="w-full bg-slate-950 border border-slate-800 text-xs rounded-xl p-2.5 text-slate-300 focus:border-purple-500 focus:outline-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="DPM++ 2M Karras"&gt;DPM++ 2M Karras&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="Euler a"&gt;Euler Ancestral (Euler a)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="DPM++ SDE Karras"&gt;DPM++ SDE Karras&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Negative Prompt --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"&gt;Negative Prompt&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;textarea id="negativePrompt" rows="3" class="w-full bg-slate-950 border border-slate-800 text-xs rounded-xl p-2.5 text-slate-300 focus:border-purple-500 focus:outline-none resize-none"&gt;worst quality, low quality, blurry, bad anatomy, bad hands, extra fingers, missing fingers&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/aside&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- RIGHT CANVAS AREA --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="flex-1 flex flex-col overflow-hidden bg-slate-950 p-4 space-y-4"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- TOP PROMPT BOX (SEAART STYLE) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="bg-slate-900 border border-slate-800 rounded-2xl p-3 shadow-xl space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;textarea id="prompt" rows="2" class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white placeholder-slate-600 focus:border-purple-500 focus:outline-none resize-none pr-32" placeholder="Describe tu personaje o escena anime semi-realista... Ej: 1girl, masterpiece, soft lighting, detailed face..."&gt;&lt;/textarea&gt;</p>
+<p class="p2"><span class="Apple-converted-space">          </span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="generateBtn" onclick="generateImage()" class="absolute right-2 bottom-3 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold text-xs px-5 py-3 rounded-lg shadow-lg shadow-purple-600/30 flex items-center space-x-2 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;✨ Generar&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- CANVAS VIEWPORT --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="flex-1 bg-slate-900/40 border border-slate-800/80 rounded-2xl flex flex-col items-center justify-center p-4 relative overflow-hidden"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Placeholder Inicial --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="placeholder" class="text-center space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="w-16 h-16 rounded-full bg-purple-500/10 border border-purple-500/20 flex items-center justify-center mx-auto text-purple-400 text-2xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>🖼️</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="text-slate-400 text-sm font-medium"&gt;Lienzo Listo&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="text-slate-600 text-xs"&gt;Escribe un prompt arriba y presiona Generar&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Loader --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="loader" class="hidden flex-col items-center space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="animate-spin rounded-full h-12 w-12 border-4 border-purple-500 border-t-transparent"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="text-purple-400 text-sm font-medium animate-pulse"&gt;Renderizando con WAI-Illustrious SDXL...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Imagen Generada --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="imageWrapper" class="hidden relative max-h-full max-w-full flex items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img id="mainResult" class="max-h-[60vh] object-contain rounded-xl shadow-2xl border border-slate-800" src="" alt="Resultado"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">          </span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;!-- Botones de Acción sobre la Imagen --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="absolute bottom-3 right-3 flex space-x-2 bg-slate-950/80 backdrop-blur p-1.5 rounded-xl border border-slate-800"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a id="downloadBtn" target="_blank" class="p-2 text-slate-300 hover:text-white hover:bg-slate-800 rounded-lg text-xs flex items-center space-x-1" download&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>⬇️ &lt;span&gt;Descargar&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Error Msg --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="errorMessage" class="hidden bg-red-950/80 border border-red-800 text-red-300 text-xs p-3 rounded-xl max-w-md text-center"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- BOTTOM HISTORY GALLERY --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="h-28 border-t border-slate-800/80 pt-2 shrink-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-2"&gt;Historial de la Sesión&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="historyList" class="flex space-x-3 overflow-x-auto pb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;!-- Las miniaturas generadas aparecerán aquí --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// CONFIGURACIÓN DE TU API</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const API_URL = "https://api.tu-servidor-gpu.com/v1/generate";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const API_KEY = "TU_API_KEY_AQUI";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentWidth = 832;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentHeight = 1216;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setRatio(ratio, w, h, btn) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>currentWidth = w;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>currentHeight = h;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll('.ratio-btn').forEach(b =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>b.classList.remove('active', 'border-purple-500', 'bg-purple-500/20', 'text-purple-300');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>b.classList.add('border-slate-800', 'bg-slate-950', 'text-slate-400');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.classList.add('active', 'border-purple-500', 'bg-purple-500/20', 'text-purple-300');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.classList.remove('border-slate-800', 'bg-slate-950', 'text-slate-400');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function generateImage() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const prompt = document.getElementById('prompt').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const negativePrompt = document.getElementById('negativePrompt').value;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const steps = document.getElementById('steps').value;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const cfg = document.getElementById('cfg').value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!prompt) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const generateBtn = document.getElementById('generateBtn');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const placeholder = document.getElementById('placeholder');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const loader = document.getElementById('loader');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const imageWrapper = document.getElementById('imageWrapper');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const mainResult = document.getElementById('mainResult');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const downloadBtn = document.getElementById('downloadBtn');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const errorMessage = document.getElementById('errorMessage');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Estado UI: Generando</p>
+<p class="p1"><span class="Apple-converted-space">      </span>generateBtn.disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>placeholder.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>imageWrapper.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>errorMessage.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>loader.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>loader.classList.add('flex');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const response = await fetch(API_URL, {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>method: 'POST',</p>
+<p class="p1"><span class="Apple-converted-space">          </span>headers: {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Authorization': `Bearer ${API_KEY}`,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Content-Type': 'application/json'</p>
+<p class="p1"><span class="Apple-converted-space">          </span>},</p>
+<p class="p1"><span class="Apple-converted-space">          </span>body: JSON.stringify({</p>
+<p class="p1"><span class="Apple-converted-space">            </span>prompt: `masterpiece, semi-realistic anime style, ${prompt}`,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>negative_prompt: negativePrompt,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: currentWidth,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: currentHeight,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>num_inference_steps: parseInt(steps),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>guidance_scale: parseFloat(cfg)</p>
+<p class="p1"><span class="Apple-converted-space">          </span>})</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!response.ok) throw new Error("No se pudo conectar con el servidor GPU.");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const data = await response.json();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (data.image_url) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>mainResult.src = data.image_url;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>downloadBtn.href = data.image_url;</p>
+<p class="p2"><span class="Apple-converted-space">          </span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>mainResult.onload = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loader.classList.remove('flex');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loader.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>imageWrapper.classList.remove('hidden');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Agregar al historial</p>
+<p class="p1"><span class="Apple-converted-space">            </span>addToHistory(data.image_url, prompt);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>throw new Error("No se recibió la URL de la imagen.");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch (err) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>loader.classList.remove('flex');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>loader.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>placeholder.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>errorMessage.textContent = err.message + " (Asegúrate de configurar la API_KEY y la URL de tu servidor backend).";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>errorMessage.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} finally {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>generateBtn.disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function addToHistory(url, promptText) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const historyList = document.getElementById('historyList');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const imgThumb = document.createElement('img');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>imgThumb.src = url;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>imgThumb.title = promptText;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>imgThumb.className = "w-16 h-16 object-cover rounded-lg border border-slate-800 hover:border-purple-500 cursor-pointer shrink-0 transition";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>imgThumb.onclick = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('mainResult').src = url;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('downloadBtn').href = url;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('placeholder').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('imageWrapper').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>historyList.prepend(imgThumb);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
